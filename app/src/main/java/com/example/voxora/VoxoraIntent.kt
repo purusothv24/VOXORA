@@ -1,0 +1,19 @@
+package com.example.voxora
+
+enum class VoxoraIntent {
+    OPEN_APP,
+    OPEN_SETTINGS,
+    OPEN_WIFI,
+    OPEN_BLUETOOTH,
+    OPEN_NETWORK,
+    OPEN_HELP,
+    OPEN_TRANSLATOR,
+    OPEN_VOXORA_SETTINGS,
+    OPEN_DEVELOPER_OPTIONS,
+    CALL_CONTACT,
+    FLASHLIGHT_ON,
+    FLASHLIGHT_OFF,
+    GO_HOME,
+    GO_BACK,
+    UNKNOWN
+}

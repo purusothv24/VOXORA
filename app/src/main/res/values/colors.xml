@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_background">#FFFFFF</color>
+    <color name="app_surface">#FFFFFFFF</color>
+    <color name="app_outline">#E3E9E1</color>
+    <color name="primary">#176B50</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_soft">#E5F2EB</color>
+    <color name="text_primary">#18221D</color>
+    <color name="text_secondary">#58675F</color>
+    <color name="ripple">#332A7557</color>
+</resources>

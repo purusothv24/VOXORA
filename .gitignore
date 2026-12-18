@@ -1,0 +1,40 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# IDE and build files
+.idea/
+.vscode/
+.kotlin/
+build/
+*.apk
+*.aab
+
+# Sensitive files
+*.jks
+*.keystore
+*.pem
+*.key
+.env
+.env.*
+google-services.json
+secrets.properties
+key.properties
+keystore.properties
+local.properties
+
+# Temporary files
+*.log
+*.tmp

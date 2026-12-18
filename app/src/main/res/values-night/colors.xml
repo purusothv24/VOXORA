@@ -1,0 +1,11 @@
+<resources>
+    <color name="app_background">#111914</color>
+    <color name="app_surface">#1C2720</color>
+    <color name="app_outline">#34443A</color>
+    <color name="primary">#70D3A6</color>
+    <color name="on_primary">#102219</color>
+    <color name="primary_soft">#263A2F</color>
+    <color name="text_primary">#F0F5F1</color>
+    <color name="text_secondary">#B8C6BD</color>
+    <color name="ripple">#3370D3A6</color>
+</resources>
