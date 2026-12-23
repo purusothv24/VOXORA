@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/light.webp" width="155" alt="VOXORA"/>
+<img src="assets/logo.png" width="155" alt="VOXORA"/>
 
 <h1>V O X O R A</h1>
 
