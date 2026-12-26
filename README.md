@@ -855,7 +855,8 @@ Panimalar Engineering College
 
 <div align="center">
 
-<img src="assets/light.webp" width="80" alt="VOXORA"/>
+
+<img src="assets/logo.png" width="80" alt="VOXORA"/>
 
 <h3>V O X O R A</h3>
 
